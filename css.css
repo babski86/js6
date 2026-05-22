@@ -1,0 +1,15 @@
+.wach {
+  background-image: url("fotoebi/wach.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 500px;
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.clock {
+  font-size: 30px;
+  color: #fff;
+}
